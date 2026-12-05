@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "miniracer:item/pitbike_engine_85cc_2t_mx"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "G G",
+    "GCG",
+    "G G"
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "C": "miniracer:kart_chassis_steel_standard"
+  },
+  "result": {
+    "id": "miniracer:kart_chassis_chromoly_light",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " R ",
+    "RTR",
+    " R "
+  ],
+  "key": {
+    "R": "minecraft:red_dye",
+    "T": "miniracer:kart_tires_slick_medium"
+  },
+  "result": {
+    "id": "miniracer:kart_tires_slick_soft",
+    "count": 1
+  }
+}

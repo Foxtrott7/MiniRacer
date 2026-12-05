@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BWB",
+    "SSS"
+  ],
+  "key": {
+    "B": "minecraft:blue_concrete",
+    "W": "minecraft:white_concrete",
+    "S": "minecraft:stone"
+  },
+  "result": {
+    "id": "miniracer:kerb_blue_white",
+    "count": 6
+  }
+}

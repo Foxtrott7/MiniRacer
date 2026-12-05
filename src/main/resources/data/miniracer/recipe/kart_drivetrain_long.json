@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "G G",
+    " D "
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "D": "miniracer:kart_drivetrain_balanced"
+  },
+  "result": {
+    "id": "miniracer:kart_drivetrain_long",
+    "count": 1
+  }
+}

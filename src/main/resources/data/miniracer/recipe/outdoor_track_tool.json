@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "EDE",
+    "III"
+  ],
+  "key": {
+    "G": "minecraft:grass_block",
+    "E": "minecraft:emerald",
+    "D": "minecraft:diamond",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "miniracer:outdoor_track_tool",
+    "count": 1
+  }
+}

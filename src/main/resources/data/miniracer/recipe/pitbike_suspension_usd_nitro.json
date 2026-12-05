@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "G G",
+    " S ",
+    "   "
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "S": "miniracer:pitbike_suspension_standard_fork"
+  },
+  "result": {
+    "id": "miniracer:pitbike_suspension_usd_nitro",
+    "count": 1
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "miniracer:block/vehicle_workbench_top",
+    "front": "miniracer:block/vehicle_workbench_front",
+    "side": "miniracer:block/vehicle_workbench_side"
+  }
+}

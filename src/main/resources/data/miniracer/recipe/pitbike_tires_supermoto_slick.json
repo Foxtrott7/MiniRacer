@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " O ",
+    "OTO",
+    " O "
+  ],
+  "key": {
+    "O": "minecraft:orange_dye",
+    "T": "miniracer:pitbike_tires_dual_sport"
+  },
+  "result": {
+    "id": "miniracer:pitbike_tires_supermoto_slick",
+    "count": 1
+  }
+}

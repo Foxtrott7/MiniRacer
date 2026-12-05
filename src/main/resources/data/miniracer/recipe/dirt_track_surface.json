@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DDD",
+    "DGD",
+    "DDD"
+  ],
+  "key": {
+    "D": "minecraft:dirt",
+    "G": "minecraft:gravel"
+  },
+  "result": {
+    "id": "miniracer:dirt_track_surface",
+    "count": 8
+  }
+}

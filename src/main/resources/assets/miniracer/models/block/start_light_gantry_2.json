@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "miniracer:block/start_light_gantry_2"
+  }
+}

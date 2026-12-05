@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    " RI",
+    "I  "
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:red_dye"
+  },
+  "result": {
+    "id": "miniracer:racing_wrench",
+    "count": 1
+  }
+}

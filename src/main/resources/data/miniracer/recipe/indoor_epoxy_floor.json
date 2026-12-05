@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "QQQ",
+    "QGQ",
+    "QQQ"
+  ],
+  "key": {
+    "Q": "minecraft:quartz",
+    "G": "minecraft:gray_concrete"
+  },
+  "result": {
+    "id": "miniracer:indoor_epoxy_floor",
+    "count": 8
+  }
+}

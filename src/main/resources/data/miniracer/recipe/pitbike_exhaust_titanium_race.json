@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    " E "
+  ],
+  "key": {
+    "D": "minecraft:diamond",
+    "E": "miniracer:pitbike_exhaust_big_bore"
+  },
+  "result": {
+    "id": "miniracer:pitbike_exhaust_titanium_race",
+    "count": 1
+  }
+}

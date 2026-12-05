@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "DBD"
+  ],
+  "key": {
+    "D": "minecraft:diamond",
+    "B": "miniracer:pitbike_brakes_wave_oversized"
+  },
+  "result": {
+    "id": "miniracer:pitbike_brakes_radial_race",
+    "count": 1
+  }
+}

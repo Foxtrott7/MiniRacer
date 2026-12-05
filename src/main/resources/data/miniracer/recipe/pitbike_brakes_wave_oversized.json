@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " O ",
+    "OBO"
+  ],
+  "key": {
+    "O": "minecraft:gold_ingot",
+    "B": "miniracer:pitbike_brakes_standard_disc"
+  },
+  "result": {
+    "id": "miniracer:pitbike_brakes_wave_oversized",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "BDB",
+    "III"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "B": "minecraft:blue_dye",
+    "D": "minecraft:diamond",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "miniracer:indoor_track_tool",
+    "count": 1
+  }
+}

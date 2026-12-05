@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "DBD",
+    " R "
+  ],
+  "key": {
+    "D": "minecraft:diamond",
+    "B": "miniracer:kart_brakes_hyd_vented",
+    "R": "minecraft:redstone_block"
+  },
+  "result": {
+    "id": "miniracer:kart_brakes_dual_race",
+    "count": 1
+  }
+}

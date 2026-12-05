@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " L ",
+    "LCL"
+  ],
+  "key": {
+    "L": "minecraft:lime_concrete",
+    "C": "miniracer:pitbike_bodywork_crf50"
+  },
+  "result": {
+    "id": "miniracer:pitbike_bodywork_modern_mx",
+    "count": 1
+  }
+}

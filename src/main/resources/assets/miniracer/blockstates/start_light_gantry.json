@@ -1,0 +1,25 @@
+{
+  "variants": {
+    "stage=0": {
+      "model": "miniracer:block/start_light_gantry_0"
+    },
+    "stage=1": {
+      "model": "miniracer:block/start_light_gantry_1"
+    },
+    "stage=2": {
+      "model": "miniracer:block/start_light_gantry_2"
+    },
+    "stage=3": {
+      "model": "miniracer:block/start_light_gantry_3"
+    },
+    "stage=4": {
+      "model": "miniracer:block/start_light_gantry_4"
+    },
+    "stage=5": {
+      "model": "miniracer:block/start_light_gantry_5"
+    },
+    "stage=6": {
+      "model": "miniracer:block/start_light_gantry_6"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " B ",
+    "BTB",
+    " B "
+  ],
+  "key": {
+    "B": "minecraft:blue_dye",
+    "T": "miniracer:kart_tires_slick_hard"
+  },
+  "result": {
+    "id": "miniracer:kart_tires_rain_wet",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "GEG",
+    "   "
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "E": "miniracer:pitbike_engine_125cc_4t"
+  },
+  "result": {
+    "id": "miniracer:pitbike_engine_140cc_4t_oil",
+    "count": 1
+  }
+}

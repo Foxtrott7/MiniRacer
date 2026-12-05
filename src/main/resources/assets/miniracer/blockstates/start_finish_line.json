@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "miniracer:block/start_finish_line"
+    }
+  }
+}

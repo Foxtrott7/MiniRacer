@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " N ",
+    "DED",
+    " R "
+  ],
+  "key": {
+    "N": "minecraft:netherite_ingot",
+    "D": "minecraft:diamond",
+    "E": "miniracer:kart_engine_125cc_2t_rotax",
+    "R": "minecraft:blaze_rod"
+  },
+  "result": {
+    "id": "miniracer:kart_engine_125cc_2t_kz",
+    "count": 1
+  }
+}

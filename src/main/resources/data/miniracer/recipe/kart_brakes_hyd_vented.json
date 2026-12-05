@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "GBG",
+    " R "
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "B": "miniracer:kart_brakes_mech_rear",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "miniracer:kart_brakes_hyd_vented",
+    "count": 1
+  }
+}

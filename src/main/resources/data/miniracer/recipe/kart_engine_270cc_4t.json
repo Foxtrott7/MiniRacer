@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "GEG",
+    " R "
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "E": "miniracer:kart_engine_200cc_4t",
+    "R": "minecraft:redstone_block"
+  },
+  "result": {
+    "id": "miniracer:kart_engine_270cc_4t",
+    "count": 1
+  }
+}

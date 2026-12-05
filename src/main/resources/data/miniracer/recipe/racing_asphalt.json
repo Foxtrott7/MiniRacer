@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GCG",
+    "GGG"
+  ],
+  "key": {
+    "G": "minecraft:gravel",
+    "C": "minecraft:black_concrete"
+  },
+  "result": {
+    "id": "miniracer:racing_asphalt",
+    "count": 8
+  }
+}

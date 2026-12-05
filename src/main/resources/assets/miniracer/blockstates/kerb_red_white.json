@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "miniracer:block/kerb_red_white"
+    },
+    "facing=east": {
+      "model": "miniracer:block/kerb_red_white",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "miniracer:block/kerb_red_white",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "miniracer:block/kerb_red_white",
+      "y": 270
+    }
+  }
+}

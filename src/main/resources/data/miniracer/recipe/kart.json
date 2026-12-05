@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RIR",
+    "IEI",
+    "C C"
+  ],
+  "key": {
+    "R": "minecraft:red_concrete",
+    "I": "minecraft:iron_ingot",
+    "E": "minecraft:furnace",
+    "C": "minecraft:black_concrete"
+  },
+  "result": {
+    "id": "miniracer:kart",
+    "count": 1
+  }
+}

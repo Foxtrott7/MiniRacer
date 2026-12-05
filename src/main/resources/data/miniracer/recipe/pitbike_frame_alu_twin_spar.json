@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "GFG",
+    "   "
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "F": "miniracer:pitbike_frame_steel_cradle"
+  },
+  "result": {
+    "id": "miniracer:pitbike_frame_alu_twin_spar",
+    "count": 1
+  }
+}

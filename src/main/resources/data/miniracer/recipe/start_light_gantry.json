@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "RGR",
+    "III"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "R": "minecraft:redstone_lamp",
+    "G": "minecraft:glowstone_dust"
+  },
+  "result": {
+    "id": "miniracer:start_light_gantry",
+    "count": 2
+  }
+}

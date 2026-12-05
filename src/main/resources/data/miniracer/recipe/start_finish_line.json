@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "BWB",
+    "WBW",
+    "BWB"
+  ],
+  "key": {
+    "B": "minecraft:black_concrete",
+    "W": "minecraft:white_concrete"
+  },
+  "result": {
+    "id": "miniracer:start_finish_line",
+    "count": 6
+  }
+}

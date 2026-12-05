@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "miniracer",
+  "version": "${version}",
+  "name": "MiniRacer",
+  "description": "Vollstaendiger Kart- und Pitbike-Motorsport-Mod fuer Minecraft 26.3 mit modularem Zusammenbau, detailliertem Tuning, realistischer Fahrphysik, dynamischem Sound und komplett ausgebauten Indoor- & Outdoor-Rennstrecken.",
+  "authors": [
+    "MiniRacer Team"
+  ],
+  "contact": {
+    "homepage": "https://github.com/miniracer/miniracer"
+  },
+  "license": "MIT",
+  "icon": "assets/miniracer/icon.png",
+  "environment": "*",
+  "mixins": [
+    "miniracer.client.mixins.json"
+  ],
+  "entrypoints": {
+    "main": [
+      "com.miniracer.MiniRacerMod"
+    ],
+    "client": [
+      "com.miniracer.client.MiniRacerClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

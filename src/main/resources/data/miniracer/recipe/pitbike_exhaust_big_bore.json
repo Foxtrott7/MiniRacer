@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    " E "
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "E": "miniracer:pitbike_exhaust_stock"
+  },
+  "result": {
+    "id": "miniracer:pitbike_exhaust_big_bore",
+    "count": 1
+  }
+}

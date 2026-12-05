@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " N ",
+    "DED",
+    " B "
+  ],
+  "key": {
+    "N": "minecraft:netherite_ingot",
+    "D": "minecraft:diamond",
+    "E": "miniracer:pitbike_engine_160cc_4t_4v",
+    "B": "minecraft:blaze_rod"
+  },
+  "result": {
+    "id": "miniracer:pitbike_engine_190cc_4t_race",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " O ",
+    "IEI",
+    "C C"
+  ],
+  "key": {
+    "O": "minecraft:orange_concrete",
+    "I": "minecraft:iron_ingot",
+    "E": "minecraft:furnace",
+    "C": "minecraft:black_concrete"
+  },
+  "result": {
+    "id": "miniracer:pitbike",
+    "count": 1
+  }
+}

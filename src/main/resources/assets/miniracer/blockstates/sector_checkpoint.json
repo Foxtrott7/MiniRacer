@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "sector=1": {
+      "model": "miniracer:block/sector_checkpoint"
+    },
+    "sector=2": {
+      "model": "miniracer:block/sector_checkpoint"
+    },
+    "sector=3": {
+      "model": "miniracer:block/sector_checkpoint"
+    }
+  }
+}

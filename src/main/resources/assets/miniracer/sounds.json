@@ -1,0 +1,202 @@
+{
+  "kart_4t_idle": {
+    "sounds": [
+      {
+        "name": "miniracer:kart_4t_idle",
+        "stream": false
+      }
+    ]
+  },
+  "kart_4t_mid": {
+    "sounds": [
+      {
+        "name": "miniracer:kart_4t_mid",
+        "stream": false
+      }
+    ]
+  },
+  "kart_4t_high": {
+    "sounds": [
+      {
+        "name": "miniracer:kart_4t_high",
+        "stream": false
+      }
+    ]
+  },
+  "kart_2t_idle": {
+    "sounds": [
+      {
+        "name": "miniracer:kart_2t_idle",
+        "stream": false
+      }
+    ]
+  },
+  "kart_2t_mid": {
+    "sounds": [
+      {
+        "name": "miniracer:kart_2t_mid",
+        "stream": false
+      }
+    ]
+  },
+  "kart_2t_high": {
+    "sounds": [
+      {
+        "name": "miniracer:kart_2t_high",
+        "stream": false
+      }
+    ]
+  },
+  "pitbike_4t_idle": {
+    "sounds": [
+      {
+        "name": "miniracer:pitbike_4t_idle",
+        "stream": false
+      }
+    ]
+  },
+  "pitbike_4t_mid": {
+    "sounds": [
+      {
+        "name": "miniracer:pitbike_4t_mid",
+        "stream": false
+      }
+    ]
+  },
+  "pitbike_4t_high": {
+    "sounds": [
+      {
+        "name": "miniracer:pitbike_4t_high",
+        "stream": false
+      }
+    ]
+  },
+  "pitbike_2t_idle": {
+    "sounds": [
+      {
+        "name": "miniracer:pitbike_2t_idle",
+        "stream": false
+      }
+    ]
+  },
+  "pitbike_2t_mid": {
+    "sounds": [
+      {
+        "name": "miniracer:pitbike_2t_mid",
+        "stream": false
+      }
+    ]
+  },
+  "pitbike_2t_high": {
+    "sounds": [
+      {
+        "name": "miniracer:pitbike_2t_high",
+        "stream": false
+      }
+    ]
+  },
+  "engine_start": {
+    "sounds": [
+      {
+        "name": "miniracer:engine_start",
+        "stream": false
+      }
+    ]
+  },
+  "exhaust_pop": {
+    "sounds": [
+      {
+        "name": "miniracer:exhaust_pop",
+        "stream": false
+      }
+    ]
+  },
+  "gear_shift": {
+    "sounds": [
+      {
+        "name": "miniracer:gear_shift",
+        "stream": false
+      }
+    ]
+  },
+  "tire_screech": {
+    "sounds": [
+      {
+        "name": "miniracer:tire_screech",
+        "stream": false
+      }
+    ]
+  },
+  "dirt_skid": {
+    "sounds": [
+      {
+        "name": "miniracer:dirt_skid",
+        "stream": false
+      }
+    ]
+  },
+  "brake_squeal": {
+    "sounds": [
+      {
+        "name": "miniracer:brake_squeal",
+        "stream": false
+      }
+    ]
+  },
+  "suspension_land": {
+    "sounds": [
+      {
+        "name": "miniracer:suspension_land",
+        "stream": false
+      }
+    ]
+  },
+  "crash_thud": {
+    "sounds": [
+      {
+        "name": "miniracer:crash_thud",
+        "stream": false
+      }
+    ]
+  },
+  "wrench_tune": {
+    "sounds": [
+      {
+        "name": "miniracer:wrench_tune",
+        "stream": false
+      }
+    ]
+  },
+  "start_beep": {
+    "sounds": [
+      {
+        "name": "miniracer:start_beep",
+        "stream": false
+      }
+    ]
+  },
+  "start_go": {
+    "sounds": [
+      {
+        "name": "miniracer:start_go",
+        "stream": false
+      }
+    ]
+  },
+  "lap_complete": {
+    "sounds": [
+      {
+        "name": "miniracer:lap_complete",
+        "stream": false
+      }
+    ]
+  },
+  "best_lap": {
+    "sounds": [
+      {
+        "name": "miniracer:best_lap",
+        "stream": false
+      }
+    ]
+  }
+}

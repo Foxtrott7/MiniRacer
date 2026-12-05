@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "CEC",
+    "   "
+  ],
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "E": "miniracer:pitbike_engine_110cc_4t"
+  },
+  "result": {
+    "id": "miniracer:pitbike_engine_125cc_4t",
+    "count": 1
+  }
+}

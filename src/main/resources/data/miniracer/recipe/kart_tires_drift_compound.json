@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " P ",
+    "PTP",
+    " P "
+  ],
+  "key": {
+    "P": "minecraft:purple_dye",
+    "T": "miniracer:kart_tires_slick_hard"
+  },
+  "result": {
+    "id": "miniracer:kart_tires_drift_compound",
+    "count": 1
+  }
+}

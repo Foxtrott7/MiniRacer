@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " D ",
+    "DFD",
+    "   "
+  ],
+  "key": {
+    "D": "minecraft:diamond",
+    "F": "miniracer:pitbike_frame_alu_twin_spar"
+  },
+  "result": {
+    "id": "miniracer:pitbike_frame_cnc_pro_race",
+    "count": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "D D",
+    "GDG"
+  ],
+  "key": {
+    "D": "minecraft:diamond",
+    "G": "miniracer:kart_drivetrain_balanced"
+  },
+  "result": {
+    "id": "miniracer:kart_drivetrain_seq_6speed",
+    "count": 1
+  }
+}

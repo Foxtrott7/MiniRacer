@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "CIC",
+    " C "
+  ],
+  "key": {
+    "C": "minecraft:black_concrete",
+    "I": "minecraft:iron_nugget"
+  },
+  "result": {
+    "id": "miniracer:kart_tires_slick_hard",
+    "count": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "R R",
+    " D "
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "D": "miniracer:kart_drivetrain_balanced"
+  },
+  "result": {
+    "id": "miniracer:kart_drivetrain_short",
+    "count": 1
+  }
+}
